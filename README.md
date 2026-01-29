@@ -1,9 +1,7 @@
 # Destined Death
 
 
-======================================================================================
-WARNING: THIS MOD WILL IRREVERSIBLY DELETE THE GAME SOFTWARE AND ALL GAME SAVE FILES.
-======================================================================================
+*WARNING: THIS MOD WILL IRREVERSIBLY DELETE THE GAME SOFTWARE AND ALL GAME SAVE FILES.*
 
 A mod for Elden Ring that reintroduces the Rune of Death into the logic of the game.
 The Rune of Death — also known as Destined Death — was removed from the Elden Ring, allowing the Tarnished to rise again each time they lose all of their HP.
